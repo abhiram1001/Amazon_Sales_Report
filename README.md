@@ -1,0 +1,1 @@
+This project analyzes Amazon sales data to identify key trends, performance insights, and customer behavior. The dataset contains order details such as product category, sales amount, profit, customer demographics, and order dates. By cleaning, processing, and visualizing the data, we aim to uncover meaningful insights that can support better decision-making.
